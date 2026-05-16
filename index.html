@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestige University - Excellence in Education</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-50">
+    <!-- Announcement Bar -->
+    <div class="bg-red-600 text-white py-2 overflow-hidden">
+        <div class="announcement-ticker whitespace-nowrap">
+            <span class="mx-8">📢 Admissions Open for 2024-2025 | Last Date: 30th June</span>
+            <span class="mx-8">🏆 Prestige University Ranked #1 in State</span>
+            <span class="mx-8">🎓 Placement Drive: 95% Students Placed</span>
+            <span class="mx-8">📅 Annual Cultural Fest: 15-17 March</span>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center">
+                        <i class="fas fa-graduation-cap text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-bold text-gray-800">Prestige University</h1>
+                        <p class="text-sm text-gray-600">Excellence in Education Since 1965</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-blue-600 font-medium transition">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 font-medium transition">About</a>
+                    <a href="#departments"
+                        class="text-gray-700 hover:text-blue-600 font-medium transition">Departments</a>
+                    <a href="#courses" class="text-gray-700 hover:text-blue-600 font-medium transition">Courses</a>
+                    <a href="#notices" class="text-gray-700 hover:text-blue-600 font-medium transition">Notices</a>
+                    <a href="#admissions"
+                        class="text-gray-700 hover:text-blue-600 font-medium transition">Admissions</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 font-medium transition">Contact</a>
+                    <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">
+                        <i class="fas fa-user mr-2"></i>Student Portal
+                    </button>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="lg:hidden text-gray-700">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="mobile-menu fixed right-0 top-0 h-full w-64 bg-white shadow-lg lg:hidden z-50">
+            <div class="p-4">
+                <button id="closeMobileMenu" class="text-gray-700 mb-8">
+                    <i class="fas fa-times text-2xl"></i>
+                </button>
+                <div class="flex flex-col space-y-4">
+                    <a href="#home" class="text-gray-700 hover:text-blue-600 font-medium py-2">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 font-medium py-2">About</a>
+                    <a href="#departments" class="text-gray-700 hover:text-blue-600 font-medium py-2">Departments</a>
+                    <a href="#courses" class="text-gray-700 hover:text-blue-600 font-medium py-2">Courses</a>
+                    <a href="#notices" class="text-gray-700 hover:text-blue-600 font-medium py-2">Notices</a>
+                    <a href="#admissions" class="text-gray-700 hover:text-blue-600 font-medium py-2">Admissions</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 font-medium py-2">Contact</a>
+                    <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">
+                        <i class="fas fa-user mr-2"></i>Student Portal
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-[600px]">
+        <img src="https://picsum.photos/seed/campus/1920/600" alt="Campus" class="w-full h-full object-cover">
+        <div class="hero-overlay absolute inset-0"></div>
+        <div class="absolute inset-0 flex items-center justify-center">
+            <div class="text-center text-white px-4 animate-fade-in">
+                <h2 class="text-5xl font-bold mb-4">Welcome to Prestige University</h2>
+                <p class="text-xl mb-8">Where Dreams Meet Opportunities</p>
+                <div class="max-w-2xl mx-auto mb-8">
+                    <div class="bg-white/20 backdrop-blur-md rounded-lg p-4 flex items-center">
+                        <input type="text" placeholder="Search courses, departments, or events..."
+                            class="flex-1 bg-transparent text-white placeholder-white/70 outline-none px-4">
+                        <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="flex justify-center space-x-4">
+                    <button class="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition">
+                        <i class="fas fa-play mr-2"></i>Virtual Tour
+                    </button>
+                    <button
+                        class="border-2 border-white text-white px-8 py-3 rounded-lg hover:bg-white hover:text-blue-600 transition">
+                        <i class="fas fa-download mr-2"></i>Download Brochure
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="py-8 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                <div class="text-center card-hover p-4 rounded-lg cursor-pointer">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <i class="fas fa-book text-blue-600 text-2xl"></i>
+                    </div>
+                    <p class="text-sm font-medium">Library</p>
+                </div>
+                <div class="text-center card-hover p-4 rounded-lg cursor-pointer">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <i class="fas fa-exam text-green-600 text-2xl"></i>
+                    </div>
+                    <p class="text-sm font-medium">Exams</p>
+                </div>
+                <div class="text-center card-hover p-4 rounded-lg cursor-pointer">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <i class="fas fa-briefcase text-purple-600 text-2xl"></i>
+                    </div>
+                    <p class="text-sm font-medium">Placements</p>
+                </div>
+                <div class="text-center card-hover p-4 rounded-lg cursor-pointer">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <i class="fas fa-calendar text-yellow-600 text-2xl"></i>
+                    </div>
+                    <p class="text-sm font-medium">Academic Calendar</p>
+                </div>
+                <div class="text-center card-hover p-4 rounded-lg cursor-pointer">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <i class="fas fa-users text-red-600 text-2xl"></i>
+                    </div>
+                    <p class="text-sm font-medium">Alumni</p>
+                </div>
+                <div class="text-center card-hover p-4 rounded-lg cursor-pointer">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <i class="fas fa-envelope text-indigo-600 text-2xl"></i>
+                    </div>
+                    <p class="text-sm font-medium">Contact</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">About Prestige University</h2>
+                    <p class="text-gray-600 mb-4">
+                        Established in 1965, Prestige University has been a beacon of excellence in higher education for
+                        over five decades. We are committed to nurturing talent, fostering innovation, and creating
+                        leaders of tomorrow.
+                    </p>
+                    <p class="text-gray-600 mb-6">
+                        Our state-of-the-art campus, world-class faculty, and industry partnerships provide students
+                        with unparalleled opportunities for growth and success.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>NAAC A+ Accredited</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>ISO 9001:2015 Certified</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>200+ Faculty Members</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>50+ Programs</span>
+                        </div>
+                    </div>
+                    <button class="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition">
+                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+                <div>
+                    <img src="https://picsum.photos/seed/about/600/400" alt="About" class="rounded-lg shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departments" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Departments</h2>
+                <p class="text-xl text-gray-600">Explore our diverse range of academic departments</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card-hover bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                        <i class="fas fa-laptop-code text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Computer Science</h3>
+                        <p class="text-gray-600 mb-4">Cutting-edge programs in AI, Machine Learning, Software
+                            Engineering, and more.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:text-blue-700">Explore Programs →</a>
+                    </div>
+                </div>
+                <div class="card-hover bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center">
+                        <i class="fas fa-flask text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Science & Technology</h3>
+                        <p class="text-gray-600 mb-4">Physics, Chemistry, Mathematics, and Applied Sciences programs.
+                        </p>
+                        <a href="#" class="text-blue-600 font-medium hover:text-blue-700">Explore Programs →</a>
+                    </div>
+                </div>
+                <div class="card-hover bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                        <i class="fas fa-briefcase text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Business & Management</h3>
+                        <p class="text-gray-600 mb-4">MBA, BBA, and specialized management programs.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:text-blue-700">Explore Programs →</a>
+                    </div>
+                </div>
+                <div class="card-hover bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-red-400 to-red-600 flex items-center justify-center">
+                        <i class="fas fa-heartbeat text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Health Sciences</h3>
+                        <p class="text-gray-600 mb-4">Medicine, Nursing, Pharmacy, and Healthcare programs.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:text-blue-700">Explore Programs →</a>
+                    </div>
+                </div>
+                <div class="card-hover bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center">
+                        <i class="fas fa-palette text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Arts & Humanities</h3>
+                        <p class="text-gray-600 mb-4">Literature, History, Philosophy, and Cultural Studies.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:text-blue-700">Explore Programs →</a>
+                    </div>
+                </div>
+                <div class="card-hover bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-indigo-400 to-indigo-600 flex items-center justify-center">
+                        <i class="fas fa-gavel text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Law & Legal Studies</h3>
+                        <p class="text-gray-600 mb-4">LLB, LLM, and specialized legal programs.</p>
+                        <a href="#" class="text-blue-600 font-medium hover:text-blue-700">Explore Programs →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notice Board Section -->
+    <section id="notices" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Notice Board</h2>
+                <p class="text-xl text-gray-600">Stay updated with latest announcements</p>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <div class="flex space-x-4 mb-6">
+                        <button class="notice-tab active px-6 py-2 rounded-lg font-medium" onclick="showNotices('all')">
+                            All Notices
+                        </button>
+                        <button class="notice-tab px-6 py-2 rounded-lg font-medium bg-gray-100"
+                            onclick="showNotices('academic')">
+                            Academic
+                        </button>
+                        <button class="notice-tab px-6 py-2 rounded-lg font-medium bg-gray-100"
+                            onclick="showNotices('events')">
+                            Events
+                        </button>
+                        <button class="notice-tab px-6 py-2 rounded-lg font-medium bg-gray-100"
+                            onclick="showNotices('exams')">
+                            Examinations
+                        </button>
+                    </div>
+                    <div id="noticeContent" class="space-y-4">
+                        <!-- Notices will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Popular Courses</h2>
+                <p class="text-xl text-gray-600">Discover our most sought-after programs</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+                <div class="card-hover bg-white rounded-lg shadow-lg p-6">
+                    <div class="text-blue-600 text-3xl mb-4">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2">B.Sc Computer Science</h3>
+                    <p class="text-gray-600 text-sm mb-4">3 Years • 150 Seats</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-blue-600 font-bold">₹90,000/year</span>
+                        <a href="#" class="text-blue-600 hover:text-blue-700">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="card-hover bg-white rounded-lg shadow-lg p-6">
+                    <div class="text-blue-600 text-3xl mb-4">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2">B.Tech AI & ML</h3>
+                    <p class="text-gray-600 text-sm mb-4">4 Years • 120 Seats</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-blue-600 font-bold">₹1,20,000/year</span>
+                        <a href="#" class="text-blue-600 hover:text-blue-700">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="card-hover bg-white rounded-lg shadow-lg p-6">
+                    <div class="text-green-600 text-3xl mb-4">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2">MBA Finance</h3>
+                    <p class="text-gray-600 text-sm mb-4">2 Years • 60 Seats</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-blue-600 font-bold">₹2,50,000/year</span>
+                        <a href="#" class="text-blue-600 hover:text-blue-700">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="card-hover bg-white rounded-lg shadow-lg p-6">
+                    <div class="text-purple-600 text-3xl mb-4">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2">B.Pharmacy</h3>
+                    <p class="text-gray-600 text-sm mb-4">4 Years • 100 Seats</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-blue-600 font-bold">₹1,00,000/year</span>
+                        <a href="#" class="text-blue-600 hover:text-blue-700">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="card-hover bg-white rounded-lg shadow-lg p-6">
+                    <div class="text-red-600 text-3xl mb-4">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2">B.Sc Biotech</h3>
+                    <p class="text-gray-600 text-sm mb-4">3 Years • 80 Seats</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-blue-600 font-bold">₹80,000/year</span>
+                        <a href="#" class="text-blue-600 hover:text-blue-700">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-8">
+                <button class="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition">
+                    View All Courses <i class="fas fa-arrow-right ml-2"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Events -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6">Latest News</h2>
+                    <div class="space-y-4">
+                        <div class="bg-white rounded-lg shadow p-4 card-hover">
+                            <div class="flex items-start space-x-4">
+                                <img src="https://picsum.photos/seed/news1/100/100" alt="News"
+                                    class="w-20 h-20 rounded-lg object-cover">
+                                <div class="flex-1">
+                                    <h3 class="font-semibold text-gray-800 mb-1">Prestige University Wins National
+                                        Excellence Award</h3>
+                                    <p class="text-sm text-gray-600 mb-2">Recognized for outstanding contribution to
+                                        higher education...</p>
+                                    <span class="text-xs text-blue-600">2 days ago</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-lg shadow p-4 card-hover">
+                            <div class="flex items-start space-x-4">
+                                <img src="https://picsum.photos/seed/news2/100/100" alt="News"
+                                    class="w-20 h-20 rounded-lg object-cover">
+                                <div class="flex-1">
+                                    <h3 class="font-semibold text-gray-800 mb-1">New Research Center for AI inaugurated
+                                    </h3>
+                                    <p class="text-sm text-gray-600 mb-2">State-of-the-art facility to advance AI
+                                        research...</p>
+                                    <span class="text-xs text-blue-600">5 days ago</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-lg shadow p-4 card-hover">
+                            <div class="flex items-start space-x-4">
+                                <img src="https://picsum.photos/seed/news3/100/100" alt="News"
+                                    class="w-20 h-20 rounded-lg object-cover">
+                                <div class="flex-1">
+                                    <h3 class="font-semibold text-gray-800 mb-1">International MoU signed with 5
+                                        Universities</h3>
+                                    <p class="text-sm text-gray-600 mb-2">Student exchange programs to begin next
+                                        semester...</p>
+                                    <span class="text-xs text-blue-600">1 week ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6">Upcoming Events</h2>
+                    <div class="space-y-4">
+                        <div class="bg-white rounded-lg shadow p-4 card-hover">
+                            <div class="flex items-center space-x-4">
+                                <div class="text-center">
+                                    <div class="bg-blue-600 text-white rounded-lg p-3">
+                                        <div class="text-2xl font-bold">15</div>
+                                        <div class="text-xs">MAR</div>
+                                    </div>
+                                </div>
+                                <div class="flex-1">
+                                    <h3 class="font-semibold text-gray-800 mb-1">Annual Cultural Fest - Utsav 2024</h3>
+                                    <p class="text-sm text-gray-600">3-day celebration of art, music, and culture</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-lg shadow p-4 card-hover">
+                            <div class="flex items-center space-x-4">
+                                <div class="text-center">
+                                    <div class="bg-green-600 text-white rounded-lg p-3">
+                                        <div class="text-2xl font-bold">22</div>
+                                        <div class="text-xs">MAR</div>
+                                    </div>
+                                </div>
+                                <div class="flex-1">
+                                    <h3 class="font-semibold text-gray-800 mb-1">Tech Summit 2024</h3>
+                                    <p class="text-sm text-gray-600">Industry leaders share insights on emerging
+                                        technologies</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-lg shadow p-4 card-hover">
+                            <div class="flex items-center space-x-4">
+                                <div class="text-center">
+                                    <div class="bg-purple-600 text-white rounded-lg p-3">
+                                        <div class="text-2xl font-bold">01</div>
+                                        <div class="text-xs">APR</div>
+                                    </div>
+                                </div>
+                                <div class="flex-1">
+                                    <h3 class="font-semibold text-gray-800 mb-1">Placement Drive 2024</h3>
+                                    <p class="text-sm text-gray-600">50+ companies participating for campus recruitment
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Campus Gallery</h2>
+                <p class="text-xl text-gray-600">A glimpse of our vibrant campus life</p>
+            </div>
+            <div class="gallery-container max-w-4xl mx-auto rounded-lg overflow-hidden shadow-lg">
+                <div class="gallery-slider" id="gallerySlider">
+                    <img src="https://picsum.photos/seed/campus1/800/400" alt="Campus" class="gallery-image">
+                    <img src="https://picsum.photos/seed/campus2/800/400" alt="Campus" class="gallery-image">
+                    <img src="https://picsum.photos/seed/campus3/800/400" alt="Campus" class="gallery-image">
+                    <img src="https://picsum.photos/seed/campus4/800/400" alt="Campus" class="gallery-image">
+                </div>
+                <button onclick="previousSlide()"
+                    class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/80 hover:bg-white text-gray-800 p-3 rounded-full">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button onclick="nextSlide()"
+                    class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/80 hover:bg-white text-gray-800 p-3 rounded-full">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Student Testimonials</h2>
+                <p class="text-xl text-gray-600">Hear from our successful alumni</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="https://picsum.photos/seed/student1/60/60" alt="Student"
+                            class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Rahul Sharma</h4>
+                            <p class="text-sm text-gray-600">B.Tech CSE, 2020</p>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600">"Prestige University provided me with the perfect foundation for my career.
+                        The faculty and infrastructure are world-class."</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="https://picsum.photos/seed/student2/60/60" alt="Student"
+                            class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Priya Patel</h4>
+                            <p class="text-sm text-gray-600">MBA, 2019</p>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600">"The practical exposure and industry connections I gained here helped me
+                        secure a great position at a top MNC."</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="https://picsum.photos/seed/student3/60/60" alt="Student"
+                            class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Amit Kumar</h4>
+                            <p class="text-sm text-gray-600">B.Sc Physics, 2021</p>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600">"The research facilities and guidance from professors helped me pursue my
+                        passion for scientific research."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="py-16 gradient-bg text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">Our Achievements</h2>
+                <p class="text-xl">Numbers that speak for themselves</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="counter text-5xl font-bold mb-2" data-target="50000">0</div>
+                    <p class="text-lg">Alumni Worldwide</p>
+                </div>
+                <div>
+                    <div class="counter text-5xl font-bold mb-2" data-target="95">0</div>
+                    <p class="text-lg">% Placement Rate</p>
+                </div>
+                <div>
+                    <div class="counter text-5xl font-bold mb-2" data-target="200">0</div>
+                    <p class="text-lg">Faculty Members</p>
+                </div>
+                <div>
+                    <div class="counter text-5xl font-bold mb-2" data-target="50">0</div>
+                    <p class="text-lg">Research Papers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-900 text-gray-300 py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center">
+                            <i class="fas fa-graduation-cap text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Prestige University</h3>
+                    </div>
+                    <p class="text-gray-400 mb-4">Excellence in Education Since 1965</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-youtube text-xl"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">Admissions</a></li>
+                        <li><a href="#" class="hover:text-white">Academics</a></li>
+                        <li><a href="#" class="hover:text-white">Research</a></li>
+                        <li><a href="#" class="hover:text-white">Campus Life</a></li>
+                        <li><a href="#" class="hover:text-white">Alumni</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Resources</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">Library</a></li>
+                        <li><a href="#" class="hover:text-white">Downloads</a></li>
+                        <li><a href="#" class="hover:text-white">FAQs</a></li>
+                        <li><a href="#" class="hover:text-white">Careers</a></li>
+                        <li><a href="#" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Contact Info</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            University Road, Prestige Nagar
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-2"></i>
+                            +91 12345 67890
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2"></i>
+                            info@prestigeuniversity.edu
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p>&copy; 2026 Prestige University. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
